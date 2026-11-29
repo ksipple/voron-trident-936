@@ -27,7 +27,7 @@
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "screensaver_type": "fireflies",
+    "screensaver_type": "random",
     "sleep_sec": 3600,
     "sleep_while_printing": false,
     "timezone": "America/New_York"
