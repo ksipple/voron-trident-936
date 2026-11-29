@@ -82,8 +82,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[a]Top left corner_ABS_2h38m.gcode\",\"job_id\":\"00073A\",\"object_height\":20.0,\"start_time\":1795906938.7376971}",
-        "outlines": "{\"filename\":\"[a]Top left corner_ABS_2h38m.gcode\",\"objects\":[[[69.2,64.4],[89.2,64.4],[229.2,214.4],[229.2,234.4],[73.2,234.4],[71.6,234.1],[70.2,233.0],[69.6,232.1],[69.2,230.4],[69.2,64.4]]]}"
+        "last_occupied": "{\"filename\":\"[a]Top right corner_ABS_2h38m.gcode\",\"job_id\":\"00073B\",\"object_height\":20.0,\"start_time\":1795955538.1931796}",
+        "outlines": "{\"filename\":\"[a]Top right corner_ABS_2h38m.gcode\",\"objects\":[[[65.0,70.0],[85.0,70.0],[235.0,210.0],[235.0,230.0],[69.0,230.0],[67.9,229.8],[66.4,229.0],[65.4,227.7],[65.0,226.0],[65.0,70.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -228,20 +228,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 3.4569444444448907
+            "used_h": 6.096944444445303
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 3.4569444444448907
+            "used_h": 6.096944444445303
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 3.4569444444448907
+            "used_h": 6.096944444445303
           }
         },
-        "total_h": 3.4569444444448907
+        "total_h": 6.096944444445303
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -454,10 +454,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.29357045888900757
+        "heat_rate": 0.29289186000823975
       },
       "heater_bed": {
-        "heat_rate": 11.08630084991455
+        "heat_rate": 11.340079307556152
       }
     }
   },
