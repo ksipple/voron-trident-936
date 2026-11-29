@@ -15,8 +15,8 @@
     },
     "gcode_preview_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 42.35874856074457,
-      "version": "1.1.0 (e82a1bb)"
+      "rate": 41.25359045343571,
+      "version": "1.1.1 (334379d)"
     },
     "gcode_render_mode": 0,
     "glass_probe": {
@@ -82,8 +82,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[a]Top right corner_ABS_2h38m.gcode\",\"job_id\":\"00073B\",\"object_height\":20.0,\"start_time\":1795955538.1931796}",
-        "outlines": "{\"filename\":\"[a]Top right corner_ABS_2h38m.gcode\",\"objects\":[[[65.0,70.0],[85.0,70.0],[235.0,210.0],[235.0,230.0],[69.0,230.0],[67.9,229.8],[66.4,229.0],[65.4,227.7],[65.0,226.0],[65.0,70.0]]]}"
+        "last_occupied": "{\"filename\":\"[a]Bottom left corner_ABS_2h38m.gcode\",\"job_id\":\"00073C\",\"object_height\":20.0,\"start_time\":1795967097.4702876}",
+        "outlines": "{\"filename\":\"[a]Bottom left corner_ABS_2h38m.gcode\",\"objects\":[[[70.0,69.0],[70.2,67.9],[71.0,66.4],[72.3,65.4],[74.0,65.0],[230.0,65.0],[230.0,85.0],[90.0,235.0],[70.0,235.0],[70.0,69.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -228,20 +228,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.096944444445303
+            "used_h": 8.735555555554475
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.096944444445303
+            "used_h": 8.735555555554475
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.096944444445303
+            "used_h": 8.735555555554475
           }
         },
-        "total_h": 6.096944444445303
+        "total_h": 8.735555555554475
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -454,10 +454,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.29289186000823975
+        "heat_rate": 0.28574883937835693
       },
       "heater_bed": {
-        "heat_rate": 11.340079307556152
+        "heat_rate": 9.217111587524414
       }
     }
   },
