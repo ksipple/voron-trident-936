@@ -82,8 +82,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"lrs_200_psu_bracket_x2_ASA_50m3s.gcode\",\"job_id\":\"000742\",\"object_height\":14.0,\"start_time\":1796059219.3407483}",
-        "outlines": "{\"filename\":\"lrs_200_psu_bracket_x2_ASA_50m3s.gcode\",\"objects\":[[[117.5,163.1],[120.5,160.1],[128.5,154.5],[167.0,152.5],[170.1,152.5],[179.5,160.1],[182.5,163.1],[182.5,165.1],[180.5,171.7],[180.1,172.1],[117.9,172.1],[117.5,171.7],[117.5,163.1]],[[117.5,138.5],[120.5,135.5],[128.5,129.9],[167.0,127.9],[170.1,127.9],[179.5,135.5],[182.5,138.5],[182.5,140.5],[180.5,147.1],[180.1,147.5],[117.9,147.5],[117.5,147.1],[117.5,138.5]]]}"
+        "last_occupied": "{\"filename\":\"roller_ABS_28m51s.gcode\",\"job_id\":\"000743\",\"object_height\":80.0,\"start_time\":1796066900.8897283}",
+        "outlines": "{\"filename\":\"roller_ABS_28m51s.gcode\",\"objects\":[[[136.5,136.5],[163.5,136.5],[163.5,163.5],[136.5,163.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -228,20 +228,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 15.339166666645669
+            "used_h": 15.5736111110894
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 15.339166666645669
+            "used_h": 15.5736111110894
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 15.339166666645669
+            "used_h": 15.5736111110894
           }
         },
-        "total_h": 15.339166666645669
+        "total_h": 15.5736111110894
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
