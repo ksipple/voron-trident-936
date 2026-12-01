@@ -92,7 +92,7 @@
             "color": "#C4D100",
             "filament_name": "Polymaker PolyLite ABS Lime",
             "spool_vendor": "Polymaker",
-            "weight": 269.82582900509465,
+            "weight": 255.86495136627764,
             "extruder_temp": 250,
             "bed_temp": 100,
             "runout_lane": null,
