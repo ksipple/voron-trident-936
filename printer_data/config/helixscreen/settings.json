@@ -82,8 +82,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"roller_ABS_28m51s.gcode\",\"job_id\":\"000749\",\"object_height\":80.0,\"start_time\":1796167888.7418776}",
-        "outlines": "{\"filename\":\"roller_ABS_28m51s.gcode\",\"objects\":[[[136.5,136.5],[163.5,136.5],[163.5,163.5],[136.5,163.5]]]}"
+        "last_occupied": "{\"filename\":\"top-roller_ASA_1h26m.gcode\",\"job_id\":\"00074A\",\"object_height\":73.4,\"start_time\":1796170542.6414454}",
+        "outlines": "{\"filename\":\"top-roller_ASA_1h26m.gcode\",\"objects\":[[[107.1,121.2],[109.5,117.8],[110.0,117.5],[136.4,117.5],[189.8,140.0],[192.9,144.5],[192.9,155.5],[189.8,160.0],[136.4,182.5],[109.8,182.5],[107.1,178.9],[107.1,121.2]],[[154.2,144.6],[154.4,142.1],[157.8,126.0],[161.8,122.0],[173.8,122.0],[177.8,126.0],[181.1,142.1],[181.3,145.3],[181.0,147.2],[177.8,162.8],[173.8,166.8],[161.7,166.8],[157.7,162.8],[154.5,147.2],[154.2,144.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -228,20 +228,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 19.58861111110014
+            "used_h": 21.035833333327215
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 19.58861111110014
+            "used_h": 21.035833333327215
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 19.58861111110014
+            "used_h": 21.035833333327215
           }
         },
-        "total_h": 19.58861111110014
+        "total_h": 21.035833333327215
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -454,10 +454,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3186764121055603
+        "heat_rate": 0.2799432873725891
       },
       "heater_bed": {
-        "heat_rate": 5.705300807952881
+        "heat_rate": 9.529223442077637
       }
     }
   },
