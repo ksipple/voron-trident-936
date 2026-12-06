@@ -88,6 +88,21 @@
         "timestamp": 1796516393,
         "total": 391,
         "window": 1
+      },
+      {
+        "heating": 89,
+        "phases": {
+          "BED_MESH": 53,
+          "CLEANING": 36,
+          "HOMING": 37,
+          "PURGING": 28,
+          "SOAKING": 118,
+          "Z_TILT": 16
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796517236,
+        "total": 412,
+        "window": 1
       }
     ]
   },
@@ -243,20 +258,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 25.349166666674932
+            "used_h": 25.549166666675603
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 25.349166666674932
+            "used_h": 25.549166666675603
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 25.349166666674932
+            "used_h": 25.549166666675603
           }
         },
-        "total_h": 25.349166666674932
+        "total_h": 25.549166666675603
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -469,10 +484,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.29135948419570923
+        "heat_rate": 0.27810579538345337
       },
       "heater_bed": {
-        "heat_rate": 4.644676685333252
+        "heat_rate": 4.3278093338012695
       }
     }
   },
