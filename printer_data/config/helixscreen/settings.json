@@ -73,6 +73,21 @@
         "timestamp": 1788984828,
         "total": 701,
         "window": 1
+      },
+      {
+        "heating": 57,
+        "phases": {
+          "BED_MESH": 34,
+          "CLEANING": 36,
+          "HOMING": 31,
+          "PURGING": 27,
+          "SOAKING": 118,
+          "Z_TILT": 24
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796516393,
+        "total": 391,
+        "window": 1
       }
     ]
   },
@@ -82,7 +97,7 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"2026HenryOnamentBack_PLA_23m45s.gcode\",\"job_id\":\"00074F\",\"object_height\":2.4,\"start_time\":1796515960.5009398}",
+        "last_occupied": "{\"filename\":\"2026HenryOnamentBack_PLA_23m45s.gcode\",\"job_id\":\"000750\",\"object_height\":2.4,\"start_time\":1796516003.4099398}",
         "outlines": "{\"filename\":\"2026HenryOnamentBack_PLA_23m45s.gcode\",\"objects\":[[[152.5,152.5],[231.5,152.5],[231.5,239.3],[152.5,239.3]]]}"
       },
       "default_macros": {
@@ -228,20 +243,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 25.341666666674907
+            "used_h": 25.349166666674932
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 25.341666666674907
+            "used_h": 25.349166666674932
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 25.341666666674907
+            "used_h": 25.349166666674932
           }
         },
-        "total_h": 25.341666666674907
+        "total_h": 25.349166666674932
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -454,10 +469,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2668619155883789
+        "heat_rate": 0.29135948419570923
       },
       "heater_bed": {
-        "heat_rate": 6.7984113693237305
+        "heat_rate": 4.644676685333252
       }
     }
   },
