@@ -12,7 +12,7 @@
             "current_map": "T0",
             "load": true,
             "prep": true,
-            "tool_loaded": true,
+            "tool_loaded": false,
             "loaded_to_hub": true,
             "material": "PLA",
             "density": 1.17,
@@ -27,13 +27,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 456.8924857960492,
+            "weight": 429.45614409877675,
             "extruder_temp": 210,
             "bed_temp": 60,
             "runout_lane": null,
-            "filament_status": "In Tool",
-            "filament_status_led": "#0000ff",
-            "status": "Tooled",
+            "filament_status": "Ready",
+            "filament_status_led": "#00cc00",
+            "status": "None",
             "dist_hub": 171.6,
             "td1_data": {}
         },
@@ -64,7 +64,7 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 607.3156450627646,
+            "weight": 594.3262674228937,
             "extruder_temp": 210,
             "bed_temp": 60,
             "runout_lane": null,
@@ -86,7 +86,7 @@
             "current_map": "T2",
             "load": true,
             "prep": true,
-            "tool_loaded": false,
+            "tool_loaded": true,
             "loaded_to_hub": true,
             "material": "PLA",
             "density": 1.25,
@@ -101,13 +101,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 857.2054381027054,
+            "weight": 853.4807074033171,
             "extruder_temp": 210,
             "bed_temp": 60,
             "runout_lane": null,
-            "filament_status": "Ready",
-            "filament_status_led": "#00cc00",
-            "status": "None",
+            "filament_status": "In Tool",
+            "filament_status_led": "#0000ff",
+            "status": "Tooled",
             "dist_hub": 116.55,
             "td1_data": {}
         },
@@ -150,13 +150,13 @@
         }
     },
     "system": {
-        "current_load": "lane1",
+        "current_load": "lane3",
         "num_units": 1,
         "num_lanes": 4,
         "num_extruders": 1,
         "extruders": {
             "extruder": {
-                "lane_loaded": "lane1"
+                "lane_loaded": "lane3"
             }
         },
         "bypass": {
