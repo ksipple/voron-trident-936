@@ -65,21 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 71,
-        "phases": {
-          "BED_MESH": 30,
-          "CLEANING": 48,
-          "HOMING": 26,
-          "PURGING": 68,
-          "Z_TILT": 31
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1796568176,
-        "total": 310,
-        "window": 1
-      },
-      {
         "heating": 95,
         "phases": {
           "BED_MESH": 29,
@@ -290,6 +275,22 @@
         "timestamp": 1796760412,
         "total": 253,
         "window": 1
+      },
+      {
+        "heating": 88,
+        "phases": {
+          "BED_MESH": 33,
+          "CLEANING": 47,
+          "HOMING": 26,
+          "PURGING": 67,
+          "SOAKING": 118,
+          "Z_TILT": 40
+        },
+        "skipped": [],
+        "temp_bucket": 1,
+        "timestamp": 1796764531,
+        "total": 474,
+        "window": 1
       }
     ]
   },
@@ -299,8 +300,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"advent calender cabin snow_PLA_43m23s.gcode\",\"job_id\":\"000765\",\"object_height\":50.15,\"start_time\":1796760159.8737419}",
-        "outlines": "{\"filename\":\"advent calender cabin snow_PLA_43m23s.gcode\",\"objects\":[[[108.5,127.1],[188.0,126.9],[191.1,134.9],[191.5,137.0],[190.9,154.2],[188.6,172.9],[108.6,173.1],[108.5,127.1]]]}"
+        "last_occupied": "{\"filename\":\"75pct-obj_1_Plansza z czapka_PLA_48m3s.gcode\",\"job_id\":\"000766\",\"object_height\":4.6,\"start_time\":1796764058.4734912}",
+        "outlines": "{\"filename\":\"75pct-obj_1_Plansza z czapka_PLA_48m3s.gcode\",\"objects\":[[[106.3,93.4],[225.7,93.4],[225.7,228.2],[106.3,228.2]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -445,20 +446,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 53.1991666664972
+            "used_h": 54.00944444426733
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 53.1991666664972
+            "used_h": 54.00944444426733
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 53.1991666664972
+            "used_h": 54.00944444426733
           }
         },
-        "total_h": 53.1991666664972
+        "total_h": 54.00944444426733
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -671,10 +672,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.28562653064727783
+        "heat_rate": 0.2682659924030304
       },
       "heater_bed": {
-        "heat_rate": 2.936757802963257
+        "heat_rate": 2.948502540588379
       }
     }
   },
