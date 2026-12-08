@@ -297,7 +297,7 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"2026Onaments_PLA_23m57s.gcode\",\"job_id\":\"000761\",\"object_height\":2.4,\"start_time\":1796737137.6507752}",
+        "last_occupied": "{\"filename\":\"2026Onaments_PLA_23m57s.gcode\",\"job_id\":\"000762\",\"object_height\":2.4,\"start_time\":1796742004.299858}",
         "outlines": "{\"filename\":\"2026Onaments_PLA_23m57s.gcode\",\"objects\":[[[114.7,154.2],[193.7,154.2],[193.7,241.1],[114.7,241.1]]]}"
       },
       "default_macros": {
@@ -443,20 +443,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 50.647222222076834
+            "used_h": 50.7627777776313
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 50.647222222076834
+            "used_h": 50.7627777776313
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 50.647222222076834
+            "used_h": 50.7627777776313
           }
         },
-        "total_h": 50.647222222076834
+        "total_h": 50.7627777776313
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
