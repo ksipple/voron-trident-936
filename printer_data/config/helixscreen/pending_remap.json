@@ -1,1 +1,14 @@
-{}
+{
+  "printers": {
+    "default": {
+      "backend_index": 0,
+      "backend_type": 2,
+      "tool_mapping": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
