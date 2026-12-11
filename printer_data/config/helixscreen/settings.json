@@ -21,9 +21,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 8.805086,
+      "frame_ms": 12.914872,
       "passed": false,
-      "version": "1.1.2 (c778a89)"
+      "version": "1.1.3 (51228a1)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -374,7 +374,7 @@
             "temperature_sensor nitehawk_mcu",
             "temperature_sensor chamber_temp"
           ],
-          "timestamp": "2026-12-08T14:37:43Z"
+          "timestamp": "2026-12-11T16:13:20Z"
         },
         "optional": []
       },
