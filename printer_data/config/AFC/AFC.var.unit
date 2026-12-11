@@ -70,7 +70,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "Error",
+            "status": "Ejecting",
             "dist_hub": 113.36,
             "td1_data": {}
         },
