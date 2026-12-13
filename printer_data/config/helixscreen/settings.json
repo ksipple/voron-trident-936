@@ -65,21 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 7,
-        "phases": {
-          "BED_MESH": 29,
-          "CLEANING": 10,
-          "HOMING": 26,
-          "PURGING": 34,
-          "Z_TILT": 24
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1796923061,
-        "total": 260,
-        "window": 1
-      },
-      {
         "heating": 69,
         "phases": {
           "BED_MESH": 30,
@@ -290,6 +275,20 @@
         "timestamp": 1797192301,
         "total": 239,
         "window": 1
+      },
+      {
+        "heating": 60,
+        "phases": {
+          "BED_MESH": 33,
+          "CLEANING": 119,
+          "HOMING": 88,
+          "PURGING": 68,
+          "Z_TILT": 24
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797195229,
+        "total": 401,
+        "window": 1
       }
     ]
   },
@@ -299,7 +298,7 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Forest for Globe V3_PLA_1h55m.gcode\",\"job_id\":\"00077F\",\"object_height\":59.9,\"start_time\":1797194499.5116415}",
+        "last_occupied": "{\"filename\":\"Forest for Globe V3_PLA_1h55m.gcode\",\"job_id\":\"000780\",\"object_height\":59.9,\"start_time\":1797194828.1469479}",
         "outlines": "{\"filename\":\"Forest for Globe V3_PLA_1h55m.gcode\",\"objects\":[[[105.9,153.2],[106.8,149.5],[107.6,147.4],[114.4,138.0],[121.4,132.2],[130.7,131.4],[141.3,131.4],[165.5,133.2],[186.5,138.9],[189.2,140.1],[191.1,142.2],[192.4,144.2],[194.0,147.7],[194.1,151.2],[193.3,154.9],[192.4,157.0],[190.8,159.0],[188.4,160.2],[168.6,167.8],[159.4,168.6],[117.0,166.4],[113.6,165.5],[110.9,164.4],[109.0,162.3],[106.7,158.5],[106.0,156.8],[105.9,153.2]]]}"
       },
       "default_macros": {
@@ -445,20 +444,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 109.47611111157387
+            "used_h": 111.41472222271628
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 109.47611111157387
+            "used_h": 111.41472222271628
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 109.47611111157387
+            "used_h": 111.41472222271628
           }
         },
-        "total_h": 109.47611111157387
+        "total_h": 111.41472222271628
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -679,10 +678,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2653883695602417
+        "heat_rate": 0.29166996479034424
       },
       "heater_bed": {
-        "heat_rate": 3.05867075920105
+        "heat_rate": 3.0406179428100586
       }
     }
   },
