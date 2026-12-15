@@ -33,7 +33,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "None",
+            "status": "Ejecting",
             "dist_hub": 171.6,
             "td1_data": {}
         },
@@ -64,7 +64,7 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 168.28067786240422,
+            "weight": 168.16004123805328,
             "extruder_temp": 210,
             "bed_temp": 60,
             "runout_lane": null,
