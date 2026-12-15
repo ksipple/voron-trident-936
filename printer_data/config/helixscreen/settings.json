@@ -65,22 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 289,
-        "phases": {
-          "BED_MESH": 29,
-          "CLEANING": 78,
-          "HOMING": 43,
-          "PURGING": 71,
-          "SOAKING": 118,
-          "Z_TILT": 24
-        },
-        "skipped": [],
-        "temp_bucket": 1,
-        "timestamp": 1797171036,
-        "total": 728,
-        "window": 1
-      },
-      {
         "heating": 126,
         "phases": {
           "BED_MESH": 30,
@@ -284,6 +268,20 @@
         "timestamp": 1797361292,
         "total": 1065,
         "window": 1
+      },
+      {
+        "heating": 846,
+        "phases": {
+          "BED_MESH": 32,
+          "CLEANING": 74,
+          "HOMING": 72,
+          "PURGING": 68,
+          "Z_TILT": 16
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797369344,
+        "total": 1265,
+        "window": 1
       }
     ]
   },
@@ -293,8 +291,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Anthead_spacer_with_cable_channels_ABS_10m28s.gcode\",\"job_id\":\"00078B\",\"object_height\":5.0,\"start_time\":1797360227.1059706}",
-        "outlines": "{\"filename\":\"Anthead_spacer_with_cable_channels_ABS_10m28s.gcode\",\"objects\":[[[122.5,144.4],[134.3,141.7],[165.7,141.7],[177.5,144.4],[177.5,146.6],[172.5,158.3],[127.5,158.3],[122.5,146.6],[122.5,144.4]]]}"
+        "last_occupied": "{\"filename\":\"[a]_revo_voron_mod_x1.stl_ABS_44m11s.gcode\",\"job_id\":\"00078C\",\"object_height\":24.4,\"start_time\":1797368079.1197069}",
+        "outlines": "{\"filename\":\"[a]_revo_voron_mod_x1.stl_ABS_44m11s.gcode\",\"objects\":[[[131.5,158.1],[136.6,129.2],[136.8,128.8],[137.5,128.5],[162.5,128.5],[163.2,128.8],[163.4,129.2],[168.5,158.1],[168.5,160.6],[166.2,163.6],[153.4,171.5],[146.6,171.5],[133.8,163.6],[131.5,160.6],[131.5,158.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -439,20 +437,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 124.51805555625215
+            "used_h": 125.27333333404212
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 124.51805555625215
+            "used_h": 125.27333333404212
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 124.51805555625215
+            "used_h": 125.27333333404212
           }
         },
-        "total_h": 124.51805555625215
+        "total_h": 125.27333333404212
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -673,10 +671,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3217184841632843
+        "heat_rate": 0.29898813366889954
       },
       "heater_bed": {
-        "heat_rate": 8.995065689086914
+        "heat_rate": 9.095254898071289
       }
     }
   },
