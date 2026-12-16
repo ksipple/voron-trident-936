@@ -291,8 +291,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"[a]_revo_voron_mod_x1.stl_ABS_44m11s.gcode\",\"job_id\":\"00078C\",\"object_height\":24.4,\"start_time\":1797368079.1197069}",
-        "outlines": "{\"filename\":\"[a]_revo_voron_mod_x1.stl_ABS_44m11s.gcode\",\"objects\":[[[131.5,158.1],[136.6,129.2],[136.8,128.8],[137.5,128.5],[162.5,128.5],[163.2,128.8],[163.4,129.2],[168.5,158.1],[168.5,160.6],[166.2,163.6],[153.4,171.5],[146.6,171.5],[133.8,163.6],[131.5,160.6],[131.5,158.1]]]}"
+        "last_occupied": "{\"filename\":\"[a]_revo_voron_mod_x1_ABS_44m39s.gcode\",\"job_id\":\"00078D\",\"object_height\":24.4,\"start_time\":1797424291.8647342}",
+        "outlines": "{\"filename\":\"[a]_revo_voron_mod_x1_ABS_44m39s.gcode\",\"objects\":[[[110.7,154.9],[115.8,126.1],[116.0,125.5],[116.7,125.3],[141.7,125.3],[142.4,125.5],[142.6,126.1],[147.7,154.9],[147.7,157.3],[145.4,160.4],[132.6,168.3],[125.9,168.3],[113.0,160.4],[110.7,157.3],[110.7,154.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
