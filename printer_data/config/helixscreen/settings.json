@@ -295,8 +295,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"BambuNozzleWiper_ASA_9m20s.gcode\",\"job_id\":\"0007A3\",\"object_height\":17.6,\"start_time\":1798139274.7193415}",
-        "outlines": "{\"filename\":\"BambuNozzleWiper_ASA_9m20s.gcode\",\"objects\":[[[153.2,140.6],[156.2,139.6],[164.4,139.6],[167.5,140.6],[167.5,160.4],[153.2,160.4],[153.2,140.6]],[[132.5,144.0],[148.2,144.0],[148.2,156.0],[132.5,156.0],[132.5,144.0]]]}"
+        "last_occupied": "{\"filename\":\"Daylight on a Stick LED Carrier V3_ASA_1h20m.gcode\",\"job_id\":\"0007A4\",\"object_height\":20.8,\"start_time\":1798141827.34838}",
+        "outlines": "{\"filename\":\"Daylight on a Stick LED Carrier V3_ASA_1h20m.gcode\",\"objects\":[[[10.0,156.6],[290.0,156.6],[290.0,173.6],[10.0,173.6],[10.0,156.6]],[[165.4,127.4],[166.4,126.4],[179.4,126.4],[180.4,127.4],[180.4,150.6],[179.4,151.6],[166.4,151.6],[165.4,150.6],[165.4,127.4]],[[145.4,127.4],[146.4,126.4],[159.4,126.4],[160.4,127.4],[160.4,150.6],[159.4,151.6],[146.4,151.6],[145.4,150.6],[145.4,127.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -441,20 +441,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 193.2419444429128
+            "used_h": 193.6974999984524
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 193.2419444429128
+            "used_h": 193.6974999984524
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 193.2419444429128
+            "used_h": 193.6974999984524
           }
         },
-        "total_h": 193.2419444429128
+        "total_h": 193.6974999984524
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
