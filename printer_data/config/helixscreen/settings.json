@@ -65,21 +65,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 642,
-        "phases": {
-          "BED_MESH": 31,
-          "CLEANING": 47,
-          "HOMING": 34,
-          "PURGING": 69,
-          "Z_TILT": 32
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1797622412,
-        "total": 944,
-        "window": 1
-      },
-      {
         "heating": 541,
         "phases": {
           "BED_MESH": 32,
@@ -286,6 +271,20 @@
         "timestamp": 1798142689,
         "total": 861,
         "window": 1
+      },
+      {
+        "heating": 998,
+        "phases": {
+          "BED_MESH": 33,
+          "CLEANING": 9,
+          "HOMING": 26,
+          "PURGING": 35,
+          "Z_TILT": 24
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798750613,
+        "total": 1448,
+        "window": 1
       }
     ]
   },
@@ -295,8 +294,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Daylight on a Stick LED Carrier V3_ASA_1h20m.gcode\",\"job_id\":\"0007A4\",\"object_height\":20.8,\"start_time\":1798141827.34838}",
-        "outlines": "{\"filename\":\"Daylight on a Stick LED Carrier V3_ASA_1h20m.gcode\",\"objects\":[[[10.0,156.6],[290.0,156.6],[290.0,173.6],[10.0,173.6],[10.0,156.6]],[[165.4,127.4],[166.4,126.4],[179.4,126.4],[180.4,127.4],[180.4,150.6],[179.4,151.6],[166.4,151.6],[165.4,150.6],[165.4,127.4]],[[145.4,127.4],[146.4,126.4],[159.4,126.4],[160.4,127.4],[160.4,150.6],[159.4,151.6],[146.4,151.6],[145.4,150.6],[145.4,127.4]]]}"
+        "last_occupied": "{\"filename\":\"Assembly_ASA_2h55m.gcode\",\"job_id\":\"0007A5\",\"object_height\":36.4,\"start_time\":1798749165.4847093}",
+        "outlines": "{\"filename\":\"Assembly_ASA_2h55m.gcode\",\"objects\":[[[12.5,248.6],[248.6,12.5],[287.5,51.4],[51.4,287.5],[12.5,248.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -441,20 +440,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 193.6974999984524
+            "used_h": 194.2636111095437
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 193.6974999984524
+            "used_h": 194.2636111095437
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 193.6974999984524
+            "used_h": 194.2636111095437
           }
         },
-        "total_h": 193.6974999984524
+        "total_h": 194.2636111095437
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -675,10 +674,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.27839136123657227
+        "heat_rate": 0.2976275384426117
       },
       "heater_bed": {
-        "heat_rate": 11.085082054138184
+        "heat_rate": 11.181431770324707
       }
     }
   },
